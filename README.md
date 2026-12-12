@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2137,100:112547&height=210&section=header&text=Irfan%20Javed&fontColor=ffffff&fontSize=54&fontAlign=50&fontAlignY=52&desc=Software%20Engineer%20%7C%20PHP%20Laravel%20%7C%20Vue%20%7C%20Next.js%20%7C%20NestJS%20%7C%20AI%20Integration&descColor=8ab4f8&descAlign=50&descAlignY=70&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2137,100:112547&height=210&section=header&text=Irfan%20Javed&fontColor=ffffff&fontSize=54&fontAlign=50&fontAlignY=52&desc=Senior%20Software%20Engineer%20%7C%20PHP%20Laravel%20%7C%20Vue%20%7C%20Next.js%20%7C%20NestJS%20%7C%20AI%20Integration&descColor=8ab4f8&descAlign=50&descAlignY=70&descSize=16" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=5%2B+Years+Building+Production+SaaS+Platforms;PHP+Laravel+%7C+Vue+3+%7C+Next.js+%7C+NestJS+%7C+TypeScript;Multi-tenant+SaaS+%7C+Microservices+%7C+REST+APIs+%7C+AI+Integration;Stripe+%7C+Shopify+%7C+WooCommerce+%7C+BigCommerce+%7C+Docker;Open+to+Remote+Opportunities+Worldwide" alt="Typing SVG" />
@@ -26,7 +26,7 @@
 
 ## About Me
 
-Software Engineer with **5+ years** building production SaaS platforms end to end in **PHP Laravel**, **Vue** and the TypeScript ecosystem (**Next.js**, **NestJS**). Currently building a Laravel 12 multi-tenant customisation SaaS with a product team, and a **NestJS + Next.js 15 B2B platform solo as a freelance project**. I take end-to-end ownership — database schema, REST APIs, frontend, CI/CD, and production deployment.
+Software Engineer with **5+ years** building production SaaS platforms end to end in **PHP Laravel**, **Vue** and the TypeScript ecosystem (**Next.js**, **NestJS**). Currently a **Senior Software Engineer at Software Alliance**, building **WorcX** — a Danish B2B SaaS on a **NestJS microservices + Next.js 15** stack. Previously built a Laravel 12 multi-tenant customisation SaaS (Custimoo) and a workforce analytics SaaS serving ~2,000 users. I take end-to-end ownership — database schema, REST APIs, frontend, CI/CD, and production deployment.
 
 | Specialization | Stack & Scope |
 |---|---|
@@ -43,7 +43,8 @@ Software Engineer with **5+ years** building production SaaS platforms end to en
 
 | Role | Company | Period |
 |---|---|---|
-| **Full Stack Developer** | [Techscale](https://custimoo.com) — Lahore, Pakistan | May 2025 – Present |
+| **Senior Software Engineer** | Software Alliance — Lahore, Pakistan | May 2026 – Present |
+| **Full Stack Developer** | [Techscale](https://custimoo.com) — Lahore, Pakistan | May 2025 – Jun 2026 |
 | **Full Stack Developer** | [CrecenTech Systems](https://www.staffviz.com) — Lahore, Pakistan | Oct 2022 – May 2025 |
 | **Senior Laravel Developer** | Storak Digital — Remote | May 2022 – Oct 2022 |
 | **Junior Laravel Developer** | Software Alliance — Lahore, Pakistan | Aug 2021 – Jun 2022 |
@@ -62,7 +63,7 @@ Software Engineer with **5+ years** building production SaaS platforms end to en
 | **~2 min → under 20 s** | Heaviest analytics report, after restructuring its queries and indexes |
 | **50+ sellers · 5,000+ products** | Multi-vendor marketplace I stabilised and hardened |
 | **40+ languages** | Localisation I shipped for a dating app's worldwide launch |
-| **95+ models · 200+ migrations** | Size of the two multi-tenant SaaS codebases I work in daily |
+| **95+ models · 200+ migrations** | Size of the two multi-tenant SaaS codebases I built and maintained |
 
 ---
 
@@ -70,7 +71,7 @@ Software Engineer with **5+ years** building production SaaS platforms end to en
 
 **Backend**
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,nestjs,nodejs,express" />
 </p>
 
 **Frontend**
